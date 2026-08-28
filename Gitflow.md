@@ -25,7 +25,7 @@ Por lo tanto, estos proyectos seguirán una metodología de trabajo equivalente,
 
 ![alt](https://help.lieberlieber.com/LemonTree/attachments/LemonTree%20and%20GitFlow/GitFlow.png)
 
-## Estrcutura de respositorio
+## Estructura de repositorio
 Repositorio Backend
 Contendrá el código relacionado con:
 * API REST.
@@ -53,8 +53,32 @@ La rama develop será la rama principal de integración del desarrollo.
 Las funcionalidades completadas serán incorporadas a esta rama mediante Pull Requests.
 
 Ejemplo:
- *
+ * feature/productos -> Pull Request -> develop
 
+La rama develop podrá contener funcionalidades que todavía no formen parte de una versión estable.
+
+### feature/*
+Las ramas feature serán utilizadas para desarrollar nuevas funcionalidades.
+Cada funcionalidad deberá contar con su propia rama.
+
+Formato:
+
+feature/<nombre-funcionalidad>
+
+Ejemplos:
+
+* feature/Usuarios
+* feature/Agenda
+* feature/Catalogo
+* feature/Servicios
+* feature/ConsultasVeterinarias
+* feature/Examenes
+* feature/Recetario
+
+El flujo será:
+ * develop -> feature/Usuarios -> desarrollo -> Pull Request -> develop
+
+Una vez integrada la funcionalidad y completado el proceso de revisión, la rama podrá ser eliminada.
 
 
 
