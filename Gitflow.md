@@ -21,7 +21,9 @@ La estructura principal estará compuesta por:
 * release/*
 * hotfix/*
 La estrategia será aplicada tanto en el repositorio de frontend, mobile como en el repositorio de backend.
-Por lo tanto, ambos proyectos seguirán una metodología de trabajo equivalente, pero las ramas pertenecerán exclusivamente a su respectivo repositorio.
+Por lo tanto, estos proyectos seguirán una metodología de trabajo equivalente, pero las ramas pertenecerán exclusivamente a su respectivo repositorio.
+
+![alt](https://help.lieberlieber.com/LemonTree/attachments/LemonTree%20and%20GitFlow/GitFlow.png)
 
 ## Estrcutura de respositorio
 Repositorio Backend
@@ -43,6 +45,17 @@ Las modificaciones llegarán a main mediante el proceso definido para las ramas 
 Ejemplo:
  * main
       * v1.0.0
+      * v1.1.0
+      * v1.1.1
+
+### develop
+La rama develop será la rama principal de integración del desarrollo.
+Las funcionalidades completadas serán incorporadas a esta rama mediante Pull Requests.
+
+Ejemplo:
+ *
+
+
 
 
 
