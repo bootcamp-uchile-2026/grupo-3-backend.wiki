@@ -4,7 +4,7 @@ Esta guía detalla los pasos para clonar, configurar, ejecutar y probar la API d
 
 ---
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
 Antes de comenzar, asegúrate de tener instalado lo siguiente en tu máquina:
 
@@ -17,7 +17,8 @@ Puedes verificar tus versiones ejecutando:
 node -v
 npm -v
 
- Pasos para la Instalación
+
+## Pasos para la Instalación
 Clonar el repositorio: Abre una terminal y clona el proyecto desde el repositorio oficial:
 
 bash
