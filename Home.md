@@ -28,7 +28,7 @@ Para facilitar la navegación, puedes utilizar el menú de la derecha (o de la b
 ### ⚙️ Desarrollo y Despliegue
 *   **[Guía de Instalación y Ejecución](Guia-de-Desarrollo):** Comandos rápidos para levantar el entorno de desarrollo y testing local.
 *   **[Estándares de Código](Estandares-de-Codigo):** Reglas para mantener un código limpio, uso de DTOs y formateadores.
-*   Documentación de Endpoints(Documentacion-API):** ([url](http://localhost:3000/api#/))
+*   Documentación de Endpoints(Documentacion-API): ([http://localhost:3000/api/](http://localhost:3000/api/))
 
 ### Versionamiento y Desarrollo colaborativo
 *   **[Estrategia adoptada](Gitflow):** La estrategia adoptada será GitFlow, utilizando Git como sistema de control de versiones y GitHub como plataforma de alojamiento y colaboración.
