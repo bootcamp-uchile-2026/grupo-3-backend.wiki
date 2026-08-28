@@ -16,3 +16,26 @@ Puedes verificar tus versiones ejecutando:
 ```bash
 node -v
 npm -v
+
+ Pasos para la Instalación
+Clonar el repositorio: Abre una terminal y clona el proyecto desde el repositorio oficial:
+
+bash
+git clone https://github.com/bootcamp-uchile-2026/grupo-3-backend.git
+Acceder a la carpeta del proyecto:
+
+bash
+cd grupo-3-backend
+Instalar dependencias: Descarga e instala todos los paquetes necesarios definidos en el package.json:
+
+bash
+npm install
+🚀 Ejecución del Servidor
+El proyecto está configurado con múltiples scripts de npm para facilitar las distintas fases de desarrollo:
+
+1. Entorno de Desarrollo (Recomendado)
+Levanta el servidor local con detección de cambios automática (Watch Mode). Cada vez que guardes un archivo, el servidor se reiniciará automáticamente:
+
+bash
+npm run start:dev
+El servidor estará disponible por defecto en: http://localhost:3000
