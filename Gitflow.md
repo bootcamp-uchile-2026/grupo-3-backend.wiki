@@ -42,7 +42,7 @@ Las modificaciones llegarán a main mediante el proceso definido para las ramas 
 
 Ejemplo:
  * main
-      ** v1.0.0
+      * v1.0.0
 
 
 
