@@ -35,7 +35,7 @@ Instalar dependencias: Descarga e instala todos los paquetes necesarios definido
 npm install
 ```
 
-##🚀 Ejecución del Servidor
+## 🚀 Ejecución del Servidor
 El proyecto está configurado con múltiples scripts de npm para facilitar las distintas fases de desarrollo:
 
 1. Entorno de Desarrollo (Recomendado)
