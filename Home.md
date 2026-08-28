@@ -31,7 +31,7 @@ Para facilitar la navegación, puedes utilizar el menú de la derecha (o de la b
 *   **[Documentación de Endpoints](Documentacion-API):** Cómo interactuar y testear los servicios a través de Swagger UI.
 
 ### Versionamiento y Desarrollo colaborativo
-*   **[Acuerdos tomados por el Equipo](Gitflow):** Comandos rápidos para levantar el entorno de desarrollo y testing local.
+*   **[Estrategia adoptada](Gitflow):** La estrategia adoptada será GitFlow, utilizando Git como sistema de control de versiones y GitHub como plataforma de alojamiento y colaboración.
 
 ---
 
