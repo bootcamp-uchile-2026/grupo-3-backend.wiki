@@ -85,7 +85,7 @@ Las ramas release serán utilizadas para preparar una nueva versión estable del
 
 Formato:
 
-release/<version>
+release/\<version\>
 
 Ejemplo:
  * release/1.0.0
@@ -102,7 +102,7 @@ Las ramas hotfix estarán destinadas a solucionar errores críticos encontrados 
 
 Formato:
 
-hotfix/<nombre-error>
+hotfix/\<nombre-error\>
 
 Ejemplo:
  * hotfix/login-error
@@ -112,5 +112,81 @@ El flujo será:
 
 Esto permitirá corregir una versión estable sin esperar al desarrollo de una nueva versión completa.
 
-###
+### Flujo general de trabajo
+El flujo de desarrollo será:
+
+* main -> release/* -> develop -> feature/* (Desarrollo) -> Pull Request -> develop 
+
+Para modificaciones urgentes:
+* main -> hotfix/* -> main / develop
+
+### Pull Requests y revisión de código
+Para mantener un desarrollo colaborativo y reducir la incorporación de errores, las ramas develop y main deberán estar protegidas.
+Los integrantes del equipo no deberán realizar modificaciones directamente sobre estas ramas.
+
+El flujo esperado será:
+* Feature -> Commit -> Push -> Pull Request -> Revisión de código -> Validación / pruebas -> Merge -> Develop
+
+Los Pull Requests deberán indicar claramente:
+* Funcionalidad o problema abordado.
+* Descripción de los cambios.
+* Relación con la tarea o issue correspondiente.
+* Evidencia de pruebas cuando corresponda.
+* Posibles impactos sobre otros componentes.
+
+### Convención de nombres
+Se utilizarán nombres descriptivos para las ramas.
+
+Nuevas funcionalidades
+feature/\<nombre\>
+Ejemplo:
+* feature/Usuarios-login
+
+Correcciones
+bugfix/\<nombre\>
+Ejemplo:
+* bugfix/product-validation
+
+Preparación de versiones
+release/\<version\>
+Ejemplo:
+* release/1.0.0
+
+Correcciones urgentes
+hotfix/\<nombre\>
+Ejemplo:
+* hotfix/payment-error
+
+Los nombres deberán utilizar preferentemente minúsculas y guiones para separar palabras.
+
+### Coordinación de cambios en la API
+Aunque frontend, mobile y backend tengan repositorios independientes, deberán coordinar los cambios que afecten el contrato de la API.
+Por ejemplo, si el backend modifica:
+* GET /usuarios/mascotas
+y cambia la estructura de su respuesta, este cambio deberá ser comunicado al equipo frontend y mobile antes de ser integrado en una versión que pueda afectar la aplicación.
+Se buscará evitar cambios incompatibles sin coordinación previa.
+En caso de requerirse cambios importantes, podrán evaluarse estrategias como:
+
+* /api/v1/usuarios
+* /api/v2/usuarios
+
+permitiendo una transición controlada entre versiones.
+
+### Responsabilidades
+Como Equipo Backend, seremos responsables de:
+
+*	Mantener el repositorio backend.
+*	Implementar la API.
+*	Mantener actualizada la documentación Swagger/OpenAPI.
+*	Informar cambios en los contratos de los servicios.
+*	Mantener la estabilidad de las versiones publicadas.
+
+### Conclusión
+
+La adopción de GitFlow permitirá mantener un flujo de trabajo ordenado y predecible para el desarrollo colaborativo del proyecto.
+La estrategia contempla repositorios independientes para frontend, mobile y backend, ramas específicas para funcionalidades, mecanismos de revisión mediante Pull Requests, preparación controlada de releases y gestión de correcciones urgentes.
+La integración entre ambos componentes se realizará a través de la API y su documentación, evitando mezclar directamente ramas o código entre los repositorios.
+De esta manera, se logra separar claramente dos responsabilidades:
+GitFlow controlará cómo evolucionarán y se versionarán los proyectos.
+La API y su contrato OpenAPI/Swagger controlan cómo se comunicarán frontend, mobile y backend.
 
