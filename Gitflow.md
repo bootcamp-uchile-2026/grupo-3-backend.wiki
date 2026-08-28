@@ -36,7 +36,7 @@ Contendrá el código relacionado con:
 * Persistencia de datos.
 * Documentación de los servicios mediante Swagger/OpenAPI.
 
-##Estructura de ramas
+## Estructura de ramas
 ### main
 La rama main contendrá únicamente versiones consideradas estables del proyecto.
 No se permitirá desarrollar directamente sobre esta rama.
@@ -80,6 +80,37 @@ El flujo será:
 
 Una vez integrada la funcionalidad y completado el proceso de revisión, la rama podrá ser eliminada.
 
+### release/*
+Las ramas release serán utilizadas para preparar una nueva versión estable del proyecto.
 
+Formato:
 
+release/<version>
+
+Ejemplo:
+ * release/1.0.0
+
+El flujo será:
+ * develop -> release/1.0.0 -> pruebas - correcciones - documentación -> main -> v1.0.0
+
+Una vez aprobada la versión, será incorporada a main y se generará el correspondiente tag de versión.
+La rama release también deberá integrarse nuevamente a develop para conservar las correcciones realizadas durante el proceso de preparación de la versión.
+
+### hotfix/*
+
+Las ramas hotfix estarán destinadas a solucionar errores críticos encontrados en versiones estables.
+
+Formato:
+
+hotfix/<nombre-error>
+
+Ejemplo:
+ * hotfix/login-error
+
+El flujo será:
+ * main -> hotfix/login-error -> correccion -> main -> develop
+
+Esto permitirá corregir una versión estable sin esperar al desarrollo de una nueva versión completa.
+
+###
 
