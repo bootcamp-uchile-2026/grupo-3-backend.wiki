@@ -40,5 +40,8 @@ Si acabas de clonar el proyecto, ejecuta estos comandos en tu terminal para inic
 # 1. Instalar dependencias
 npm install
 
-# 2. Iniciar en modo desarrollo
+# 2. Compilacion de proyecto de TypeScript a JavaScript
+npm run build
+
+# 3. Iniciar en modo desarrollo
 npm run start:dev
