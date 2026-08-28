@@ -5,9 +5,9 @@ El objetivo es definir una metodología común que permita organizar el desarrol
 ---
 ## Alcance
 Esta estrategia será aplicada de manera independiente a los dos componentes principales del proyecto:
-•	Frontend: aplicación encargada de la interfaz y experiencia de usuario.
-•	Mobile: aplicación encargada de la interfaz y experiencia de usuario en dispositivos móviles.
-•	Backend: API encargada de la lógica de negocio, persistencia de datos y exposición de servicios.
+*	Frontend: aplicación encargada de la interfaz y experiencia de usuario.
+*	Mobile: aplicación encargada de la interfaz y experiencia de usuario en dispositivos móviles.
+*	Backend: API encargada de la lógica de negocio, persistencia de datos y exposición de servicios.
 Cada componente contará con su propio repositorio Git y, por lo tanto, tendrá su propio conjunto de ramas.
 La existencia de repositorios independientes permite que los equipos puedan desarrollar, revisar y versionar sus respectivos componentes sin necesidad de mezclar directamente el código de frontend y mobile con el código de backend.
 
