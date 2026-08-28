@@ -30,6 +30,9 @@ Para facilitar la navegación, puedes utilizar el menú de la derecha (o de la b
 *   **[Estándares de Código](Estandares-de-Codigo):** Reglas para mantener un código limpio, uso de DTOs y formateadores.
 *   **[Documentación de Endpoints](Documentacion-API):** Cómo interactuar y testear los servicios a través de Swagger UI.
 
+### Versionamiento y Desarrollo colaborativo
+*
+
 ---
 
 ## ⚡ Inicio Rápido en Local
