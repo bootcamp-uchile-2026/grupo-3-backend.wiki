@@ -16,14 +16,15 @@ Puedes verificar tus versiones ejecutando:
 ```bash
 node -v
 npm -v
-
+```
 
 ## Pasos para la Instalación
 Clonar el repositorio: Abre una terminal y clona el proyecto desde el repositorio oficial:
 
-bash
-git clone https://github.com/bootcamp-uchile-2026/grupo-3-backend.git
 Acceder a la carpeta del proyecto:
+```bash
+git clone https://github.com/bootcamp-uchile-2026/grupo-3-backend.git
+```
 
 bash
 cd grupo-3-backend
