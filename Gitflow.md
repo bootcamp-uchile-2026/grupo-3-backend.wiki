@@ -1,4 +1,4 @@
-# Módulo de Usuarios y Citas
+# Verisionamiento Gitflow
 El presente documento establece la estrategia de versionamiento y el flujo de ramas que se utilizará durante el desarrollo colaborativo del proyecto PetLove.
 El objetivo es definir una metodología común que permita organizar el desarrollo, facilitar la colaboración entre los integrantes del equipo, mantener un historial claro de cambios y controlar la incorporación de nuevas funcionalidades y correcciones.
 
@@ -63,7 +63,7 @@ Cada funcionalidad deberá contar con su propia rama.
 
 Formato:
 
-feature/<nombre-funcionalidad>
+feature/"<nombre-funcionalidad>"
 
 Ejemplos:
 
