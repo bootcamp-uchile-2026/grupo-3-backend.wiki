@@ -12,5 +12,37 @@ Cada componente contará con su propio repositorio Git y, por lo tanto, tendrá 
 La existencia de repositorios independientes permite que los equipos puedan desarrollar, revisar y versionar sus respectivos componentes sin necesidad de mezclar directamente el código de frontend y mobile con el código de backend.
 
 
-### 1. Persona (Base común)
-Es una clase abstracta de la cual heredan los Dueños y Veterinarios.
+## Decisión adoptada
+Se ha decidido utilizar GitFlow como estrategia de branching para organizar el desarrollo colaborativo.
+La estructura principal estará compuesta por:
+* main
+* develop
+* feature/*
+* release/*
+* hotfix/*
+La estrategia será aplicada tanto en el repositorio de frontend, mobile como en el repositorio de backend.
+Por lo tanto, ambos proyectos seguirán una metodología de trabajo equivalente, pero las ramas pertenecerán exclusivamente a su respectivo repositorio.
+
+## Estrcutura de respositorio
+Repositorio Backend
+Contendrá el código relacionado con:
+* API REST.
+* Lógica de negocio.
+* Acceso a datos.
+* Autenticación y autorización.
+* Validaciones.
+* Persistencia de datos.
+* Documentación de los servicios mediante Swagger/OpenAPI.
+
+##Estructura de ramas
+### main
+La rama main contendrá únicamente versiones consideradas estables del proyecto.
+No se permitirá desarrollar directamente sobre esta rama.
+Las modificaciones llegarán a main mediante el proceso definido para las ramas release y hotfix.
+
+Ejemplo:
+ * main
+      ** v1.0.0
+
+
+
