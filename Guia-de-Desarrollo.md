@@ -25,19 +25,23 @@ Acceder a la carpeta del proyecto:
 ```bash
 git clone https://github.com/bootcamp-uchile-2026/grupo-3-backend.git
 ```
-
-bash
+Acceder a la carpeta del proyecto:
+```bash
 cd grupo-3-backend
+```
 Instalar dependencias: Descarga e instala todos los paquetes necesarios definidos en el package.json:
 
-bash
+```bash
 npm install
-🚀 Ejecución del Servidor
+```
+
+##🚀 Ejecución del Servidor
 El proyecto está configurado con múltiples scripts de npm para facilitar las distintas fases de desarrollo:
 
 1. Entorno de Desarrollo (Recomendado)
 Levanta el servidor local con detección de cambios automática (Watch Mode). Cada vez que guardes un archivo, el servidor se reiniciará automáticamente:
 
-bash
+```bash
 npm run start:dev
+```
 El servidor estará disponible por defecto en: http://localhost:3000
