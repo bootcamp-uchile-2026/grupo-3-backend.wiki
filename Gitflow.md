@@ -63,7 +63,7 @@ Cada funcionalidad deberá contar con su propia rama.
 
 Formato:
 
-feature/"<nombre-funcionalidad>"
+feature/'<nombre-funcionalidad>'
 
 Ejemplos:
 
