@@ -26,7 +26,7 @@ Para facilitar la navegación, puedes utilizar el menú de la derecha (o de la b
 *   **[Módulo de Catálogo](Modulo-Catalogo):** Inventario de productos físicos en venta y catálogo de servicios veterinarios/estéticos.
 
 ### ⚙️ Desarrollo y Despliegue
-*   **[Diagrama de clases](Diagrama): Diagrama de clases inicial para el proyecto en base a User Histories y Sitemap
+*   **[Diagrama de clases](Diagrama):** Diagrama de clases inicial para el proyecto en base a User Histories y Sitemap
 *   **[Guía de Instalación y Ejecución](Guia-de-Desarrollo):** Comandos rápidos para levantar el entorno de desarrollo y testing local.
 *   **[Estándares de Código](Estandares-de-Codigo):** Reglas para mantener un código limpio, uso de DTOs y formateadores.
 *   Documentación de Endpoints(Documentacion-API): ([http://localhost:3000/api/](http://localhost:3000/api/))
