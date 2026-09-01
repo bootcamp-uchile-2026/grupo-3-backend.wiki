@@ -71,7 +71,7 @@ Controla la reserva de turnos de atención.
 
 ## 🔄 DTO's de Entrada y Salida 
 ### Dueños de Mascotas
-####DTO Entrada: CreateDuenioDto
+#### DTO Entrada: CreateDuenioDto
 | Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- | :--- |
 | `nombre` | `string` | Nombre de la persona | Sí |
@@ -86,7 +86,7 @@ Metodos Asociados:
 *   `PUT /usuarios/duenios/:id` - Modificar información de un dueño.
 
 
-####DTO Salida: GetDuenioDto
+#### DTO Salida: GetDuenioDto
 | Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- | :--- |
 | `id` | `string` | Identificador único | Sí |
