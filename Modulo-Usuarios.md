@@ -72,7 +72,9 @@ Controla la reserva de turnos de atención.
 ## 🔄 DTO's de Entrada y Salida 
 ### Dueños de Mascotas
 *   `GET /usuarios/duenios` - Obtener lista de dueños.
+
 DTO Salida:
+
 | Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- | :--- |
 | `id` | `string` | Identificador único | Sí |
