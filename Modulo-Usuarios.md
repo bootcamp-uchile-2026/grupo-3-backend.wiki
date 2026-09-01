@@ -71,10 +71,22 @@ Controla la reserva de turnos de atención.
 
 ## 🔄 DTO's de Entrada y Salida 
 ### Dueños de Mascotas
-*   `GET /usuarios/duenios` - Obtener lista de dueños.
+####DTO Entrada: CreateDuenioDto
+| Atributo | Tipo | Descripción | Requerido |
+| :--- | :--- | :--- | :--- |
+| `nombre` | `string` | Nombre de la persona | Sí |
+| `apellidos` | `string` | Apellidos de la persona | Sí |
+| `edad` | `number` | Edad de la persona | Sí |
+| `direccion` | `string` | Dirección física | Sí |
+| `correoElectronico`| `string` | Correo electrónico de contacto | Sí |
+| `password` | `string` | Contraseña de la cuenta | Sí |
 
-DTO Salida: GetDuenioDto
+Metodos Asociados:
+*   `POST /usuarios/duenios` - Crear un nuevo dueño.
+*   `PUT /usuarios/duenios/:id` - Modificar información de un dueño.
 
+
+####DTO Salida: GetDuenioDto
 | Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- | :--- |
 | `id` | `string` | Identificador único | Sí |
@@ -84,3 +96,8 @@ DTO Salida: GetDuenioDto
 | `direccion` | `string` | Dirección física | Sí |
 | `correoElectronico`| `string` | Correo electrónico de contacto | Sí |
 
+Metodos Asociados:
+*   `GET /usuarios/duenios` - Obtener lista de dueños.
+*   `POST /usuarios/duenios` - Crear un nuevo dueño.
+*   `GET /usuarios/duenios/:id` - Obtener información detallada de un dueño por ID.
+*   `PUT /usuarios/duenios/:id` - Modificar información de un dueño.
