@@ -68,3 +68,17 @@ Controla la reserva de turnos de atención.
 *   `GET /usuarios/citas/:id` - Consultar detalles de una cita.
 *   `PUT /usuarios/citas/:id` - Reprogramar o modificar los datos de una cita.
 *   `DELETE /usuarios/citas/:id` - Cancelar una cita.
+
+## 🔄 DTO's de Entrada y Salida 
+### Dueños de Mascotas
+*   `GET /usuarios/duenios` - Obtener lista de dueños.
+DTO Salida:
+| Atributo | Tipo | Descripción | Requerido |
+| :--- | :--- | :--- | :--- |
+| `id` | `string` | Identificador único | Sí |
+| `nombre` | `string` | Nombre de la persona | Sí |
+| `apellidos` | `string` | Apellidos de la persona | Sí |
+| `edad` | `number` | Edad de la persona | Sí |
+| `direccion` | `string` | Dirección física | Sí |
+| `correoElectronico`| `string` | Correo electrónico de contacto | Sí |
+
