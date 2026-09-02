@@ -71,7 +71,7 @@ Controla la reserva de turnos de atención.
 
 ## 🔄 DTO's de Entrada y Salida 
 ### Dueños de Mascotas
-#### DTO Entrada: CreateDuenioDto
+#### DTO Entrada: create-duenio.dto
 | Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- | :--- |
 | `nombre` | `string` | Nombre de la persona | Sí |
@@ -86,7 +86,7 @@ Metodos Asociados:
 *   `PUT /usuarios/duenios/:id` - Modificar información de un dueño.
 
 
-#### DTO Salida: GetDuenioDto
+#### DTO Salida: get-duenio.dto
 | Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- | :--- |
 | `id` | `string` | Identificador único | Sí |
@@ -101,3 +101,40 @@ Metodos Asociados:
 *   `POST /usuarios/duenios` - Crear un nuevo dueño.
 *   `GET /usuarios/duenios/:id` - Obtener información detallada de un dueño por ID.
 *   `PUT /usuarios/duenios/:id` - Modificar información de un dueño.
+
+### Mascotas (Fichas)
+#### DTO Entrada: create-mascota.dto
+| Atributo | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `nombre` | `string` | Nombre de la mascota |
+| `especie` | `string` | Especie (ej. Perro, Gato, Conejo) |
+| `raza` | `string` | Raza de la mascota |
+| `fechaNacimiento` | `Date` | Fecha de nacimiento |
+| `edad` | `number` | Edad de la mascota en años |
+| `peso` | `number` | Peso de la mascota en kg |
+| `sexo` | `string` | Sexo de la mascota (M/F o Macho/Hembra) |
+| `foto` | `string` | URL o ruta de la foto de la mascota |
+| `duenioId` | `string` | Identificador del dueño asociado |
+
+Metodos Asociados:
+*   `POST /usuarios/mascotas` - Registrar una mascota.
+*   `PUT /usuarios/mascotas/:id` - Actualizar datos de la mascota (peso, edad, foto, etc.).
+
+#### DTO Salida: get-mascota.dto
+| Atributo | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `id` | `string` | Identificador único de la mascota |
+| `nombre` | `string` | Nombre de la mascota |
+| `especie` | `string` | Especie (ej. Perro, Gato, Conejo) |
+| `raza` | `string` | Raza de la mascota |
+| `fechaNacimiento` | `Date` | Fecha de nacimiento |
+| `edad` | `number` | Edad de la mascota en años |
+| `peso` | `number` | Peso de la mascota en kg |
+| `sexo` | `string` | Sexo de la mascota (M/F o Macho/Hembra) |
+| `foto` | `string` | URL o ruta de la foto de la mascota |
+| `duenioId` | `string` | Identificador del dueño asociado |
+
+Metodos Asociados:
+*   `GET /usuarios/mascotas` - Obtener lista de mascotas registradas.
+*   `POST /usuarios/mascotas` - Registrar una mascota.
+*   `GET /usuarios/mascotas/:id` - Obtener ficha médica de una mascota por ID.
