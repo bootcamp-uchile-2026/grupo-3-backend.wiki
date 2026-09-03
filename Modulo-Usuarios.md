@@ -88,7 +88,7 @@ Metodos Asociados:
 
 #### DTO Salida: get-duenio.dto
 
-| Atributo | Tipo | Descripción | 
+| Atributo | Tipo | Descripción |
 | :--- | :--- | :--- | :--- |
 | `id` | `string` | Identificador único |
 | `nombre` | `string` | Nombre de la persona |
