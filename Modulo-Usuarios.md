@@ -89,7 +89,7 @@ Metodos Asociados:
 #### DTO Salida: get-duenio.dto
 
 | Atributo | Tipo | Descripción |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | `id` | `string` | Identificador único |
 | `nombre` | `string` | Nombre de la persona |
 | `apellidos` | `string` | Apellidos de la persona |
@@ -106,7 +106,7 @@ Metodos Asociados:
 ### Mascotas (Fichas)
 #### DTO Entrada: create-mascota.dto
 | Atributo | Tipo | Descripción | Requerido |
-| :--- | :--- | :--- |
+| :--- | :--- | :--- | :--- |
 | `nombre` | `string` | Nombre de la mascota | Sí |
 | `especie` | `string` | Especie (ej. Perro, Gato, Conejo) | Sí |
 | `raza` | `string` | Raza de la mascota | Sí |
