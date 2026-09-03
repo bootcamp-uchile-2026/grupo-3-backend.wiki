@@ -87,14 +87,14 @@ Metodos Asociados:
 
 
 #### DTO Salida: get-duenio.dto
-| Atributo | Tipo | Descripción | Requerido |
+| Atributo | Tipo | Descripción |
 | :--- | :--- | :--- | :--- |
-| `id` | `string` | Identificador único | Sí |
-| `nombre` | `string` | Nombre de la persona | Sí |
-| `apellidos` | `string` | Apellidos de la persona | Sí |
-| `edad` | `number` | Edad de la persona | Sí |
-| `direccion` | `string` | Dirección física | Sí |
-| `correoElectronico`| `string` | Correo electrónico de contacto | Sí |
+| `id` | `string` | Identificador único |
+| `nombre` | `string` | Nombre de la persona |
+| `apellidos` | `string` | Apellidos de la persona |
+| `edad` | `number` | Edad de la persona |
+| `direccion` | `string` | Dirección física |
+| `correoElectronico`| `string` | Correo electrónico de contacto |
 
 Metodos Asociados:
 *   `GET /usuarios/duenios` - Obtener lista de dueños.
@@ -104,17 +104,17 @@ Metodos Asociados:
 
 ### Mascotas (Fichas)
 #### DTO Entrada: create-mascota.dto
-| Atributo | Tipo | Descripción |
+| Atributo | Tipo | Descripción | Requerido |
 | :--- | :--- | :--- |
-| `nombre` | `string` | Nombre de la mascota |
-| `especie` | `string` | Especie (ej. Perro, Gato, Conejo) |
-| `raza` | `string` | Raza de la mascota |
-| `fechaNacimiento` | `Date` | Fecha de nacimiento |
-| `edad` | `number` | Edad de la mascota en años |
-| `peso` | `number` | Peso de la mascota en kg |
-| `sexo` | `string` | Sexo de la mascota (M/F o Macho/Hembra) |
-| `foto` | `string` | URL o ruta de la foto de la mascota |
-| `duenioId` | `string` | Identificador del dueño asociado |
+| `nombre` | `string` | Nombre de la mascota | Sí |
+| `especie` | `string` | Especie (ej. Perro, Gato, Conejo) | Sí |
+| `raza` | `string` | Raza de la mascota | Sí |
+| `fechaNacimiento` | `Date` | Fecha de nacimiento | Sí |
+| `edad` | `number` | Edad de la mascota en años | Sí |
+| `peso` | `number` | Peso de la mascota en kg | Sí |
+| `sexo` | `string` | Sexo de la mascota (M/F o Macho/Hembra) | Sí |
+| `foto` | `string` | URL o ruta de la foto de la mascota | Sí |
+| `duenioId` | `string` | Identificador del dueño asociado | Sí |
 
 Metodos Asociados:
 *   `POST /usuarios/mascotas` - Registrar una mascota.
