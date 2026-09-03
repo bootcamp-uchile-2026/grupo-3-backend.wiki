@@ -68,6 +68,8 @@ Controla la reserva de turnos de atención.
 *   `GET /usuarios/citas/:id` - Consultar detalles de una cita.
 *   `PUT /usuarios/citas/:id` - Reprogramar o modificar los datos de una cita.
 *   `DELETE /usuarios/citas/:id` - Cancelar una cita.
+*   `GET /usuarios/citas/duenio/:duenioId` - Consultar citas de un dueño.
+*   `GET /usuarios/citas/veterinario/:veterinarioId` - Consultar citas de un veterinario.
 
 ## 🔄 DTO's de Entrada y Salida 
 ### Dueños de Mascotas
@@ -139,3 +141,66 @@ Metodos Asociados:
 *   `GET /usuarios/mascotas` - Obtener lista de mascotas registradas.
 *   `POST /usuarios/mascotas` - Registrar una mascota.
 *   `GET /usuarios/mascotas/:id` - Obtener ficha médica de una mascota por ID.
+*   `PUT /usuarios/mascotas/:id` - Actualizar datos de la mascota (peso, edad, foto, etc.).
+
+### Veterinarios
+#### DTO Entrada: create-veterinario.dto
+| Atributo | Tipo | Descripción | Requerido |
+| :--- | :--- | :--- | :--- |
+| `nombre` | `string` | Nombre de la persona | Sí |
+| `apellidos` | `string` | Apellidos de la persona | Sí |
+| `edad` | `number` | Edad de la persona | Sí |
+| `direccion` | `string` | Dirección física | Sí |
+| `correoElectronico`| `string` | Correo electrónico de contacto | Sí |
+| `password` | `string` | Contraseña de la cuenta | Sí |
+| `especialidad` | `string` | Especialidad médica del veterinario (ej. Cardiología, Fisioterapia) | No |
+
+Metodos Asociados:
+*   `POST /usuarios/veterinarios` - Registrar un nuevo veterinario con su especialidad.
+*   `PUT /usuarios/veterinarios/:id` - Modificar datos del veterinario.
+
+
+#### DTO Salida: get-veterinario.dto
+| Atributo | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `id` | `string` | Identificador único |
+| `nombre` | `string` | Nombre de la persona |
+| `apellidos` | `string` | Apellidos de la persona |
+| `edad` | `number` | Edad de la persona |
+| `direccion` | `string` | Dirección física |
+| `correoElectronico`| `string` | Correo electrónico de contacto |
+| `especialidad` | `string` | Especialidad médica del veterinario (ej. Cardiología, Fisioterapia) |
+
+Metodos Asociados:
+*   `GET /usuarios/veterinarios` - Listar el personal médico activo.
+*   `POST /usuarios/veterinarios` - Registrar un nuevo veterinario con su especialidad.
+*   `GET /usuarios/veterinarios/:id` - Obtener ficha del veterinario por ID.
+*   `PUT /usuarios/veterinarios/:id` - Modificar datos del veterinario.
+
+### Agenda de Citas
+#### DTO Entrada: create-cita.dto
+| Atributo | Tipo | Descripción | Requerido |
+| :--- | :--- | :--- | :--- |
+| `fechaCita` | `Date` | Fecha y hora programada de la cita | Sí |
+| `duenioId` | `string` | Identificador del dueño que solicita | Sí |
+| `veterinarioId` | `string` | Identificador del veterinario asignado | Sí |
+
+Metodos Asociados:
+*   `POST /usuarios/citas` - Reservar una nueva cita veterinaria.
+*   `PUT /usuarios/citas/:id` - Reprogramar o modificar los datos de una cita.
+
+#### DTO Salida: create-cita.dto
+| Atributo | Tipo | Descripción |
+| :--- | :--- | :--- |
+| `id` | `string` | Identificador único de la cita |
+| `fechaCita` | `Date` | Fecha y hora programada de la cita |
+| `duenioId` | `string` | Identificador del dueño que solicita |
+| `veterinarioId` | `string` | Identificador del veterinario asignado |
+
+Metodos Asociados:
+*   `GET /usuarios/citas` - Listar todas las citas programadas.
+*   `POST /usuarios/citas` - Reservar una nueva cita veterinaria.
+*   `GET /usuarios/citas/:id` - Consultar detalles de una cita.
+*   `PUT /usuarios/citas/:id` - Reprogramar o modificar los datos de una cita.
+*   `GET /usuarios/citas/duenio/:duenioId` - Consultar detalles de una cita.
+*   `GET /usuarios/citas/veterinario/:veterinarioId` - Consultar detalles de una cita.
