@@ -189,7 +189,7 @@ Metodos Asociados:
 *   `POST /usuarios/citas` - Reservar una nueva cita veterinaria.
 *   `PUT /usuarios/citas/:id` - Reprogramar o modificar los datos de una cita.
 
-#### DTO Salida: create-cita.dto
+#### DTO Salida: get-cita.dto
 | Atributo | Tipo | Descripción |
 | :--- | :--- | :--- |
 | `id` | `string` | Identificador único de la cita |
